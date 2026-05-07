@@ -4,10 +4,11 @@
 @tailwind utilities;
 
 :root {
-  --brand-green: 14 36% 12%; /* #14241c */
-  --brand-copper: 24 43% 53%; /* #c07a5f */
-  --brand-gold: 38 41% 65%; /* #d3ae79 */
-  --brand-cream: 40 33% 96%; /* #f7f5f0 */
+  --brand-green: 161 56% 9%; /* #0a2420 */
+  --brand-dark-green: 161 56% 7%; /* #081d1a */
+  --brand-copper: 17 43% 56%; /* #c07a5f */
+  --brand-gold: 40 46% 61%; /* #c9a96e */
+  --brand-cream: 40 33% 94%; /* #f5f0e8 */
   --font-display: 'Cormorant Garamond', serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
 }
@@ -23,7 +24,7 @@ body {
 }
 
 .text-gradient-gold {
-  background: linear-gradient(135deg, #d3ae79 0%, #fef0c7 50%, #c07a5f 100%);
+  background: linear-gradient(135deg, #c9a96e 0%, #fef0c7 50%, #c07a5f 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
