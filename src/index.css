@@ -1,0 +1,30 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;0,700;1,400&family=Plus+Jakarta+Sans:wght@300;400;500;600&display=swap');
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --brand-green: 14 36% 12%; /* #14241c */
+  --brand-copper: 24 43% 53%; /* #c07a5f */
+  --brand-gold: 38 41% 65%; /* #d3ae79 */
+  --brand-cream: 40 33% 96%; /* #f7f5f0 */
+  --font-display: 'Cormorant Garamond', serif;
+  --font-body: 'Plus Jakarta Sans', sans-serif;
+}
+
+body {
+  background-color: hsl(var(--brand-green));
+  color: hsl(var(--brand-cream));
+  font-family: var(--font-body);
+}
+
+.font-display {
+  font-family: var(--font-display);
+}
+
+.text-gradient-gold {
+  background: linear-gradient(135deg, #d3ae79 0%, #fef0c7 50%, #c07a5f 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}

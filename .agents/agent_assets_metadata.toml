@@ -1,0 +1,8 @@
+uploads = []
+outputs = []
+
+[[generated]]
+id = "jWUare47cfL8ZaGpysND4"
+uri = "file://public/images/shimmer-bg.png"
+type = "image"
+title = "golden bokeh shimmer texture"
