@@ -1,7 +1,7 @@
 import { Link } from "wouter";
 import { motion } from "framer-motion";
 import { useState } from "react";
-import logoImg from "@assets/image_1778166073366.png";
+import logoImg from "@assets/image_1778222857135.png";
 import SuitShowcase from "../components/SuitShowcase";
 
 const fadeUp = {
