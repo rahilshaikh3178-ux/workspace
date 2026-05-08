@@ -4,18 +4,20 @@
 @tailwind utilities;
 
 :root {
-  --brand-green: 161 56% 9%; /* #0a2420 */
-  --brand-dark-green: 161 56% 7%; /* #081d1a */
-  --brand-copper: 17 43% 56%; /* #c07a5f */
-  --brand-gold: 40 46% 61%; /* #c9a96e */
-  --brand-cream: 40 33% 94%; /* #f5f0e8 */
+  --brand-bg: #031C1C;
+  --brand-mid: #042A2A;
+  --brand-peacock: #00B4A0;
+  --brand-bright: #00D4BC;
+  --brand-deep: #005858;
+  --brand-gold: #c9a96e;
+  --brand-cream: #e8f5f4;
   --font-display: 'Cormorant Garamond', serif;
   --font-body: 'Plus Jakarta Sans', sans-serif;
 }
 
 body {
-  background-color: hsl(var(--brand-green));
-  color: hsl(var(--brand-cream));
+  background-color: var(--brand-bg);
+  color: var(--brand-cream);
   font-family: var(--font-body);
 }
 
@@ -23,8 +25,15 @@ body {
   font-family: var(--font-display);
 }
 
+.text-gradient-peacock {
+  background: linear-gradient(135deg, #00D4BC 0%, #7FFFD4 50%, #00B4A0 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
 .text-gradient-gold {
-  background: linear-gradient(135deg, #c9a96e 0%, #fef0c7 50%, #c07a5f 100%);
+  background: linear-gradient(135deg, #c9a96e 0%, #fef0c7 50%, #00D4BC 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
